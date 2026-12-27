@@ -233,3 +233,20 @@ body {
   border-top: 1px solid var(--border);
   padding: 1.75rem 0;
 }
+/* Keep contact action buttons from shrinking on mobile when label changes */
+#contact .btn {
+  flex: 0 0 auto;
+}
+
+#copyEmailBtn,
+#copyPhoneBtn {
+  min-width: 11.5rem;
+  justify-content: center;
+}
+
+@media (max-width: 575.98px) {
+  #contact .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
