@@ -22,24 +22,26 @@ filterButtons.forEach((btn) => {
   });
 });
 
-// Copy email button
-// Copy email button
-const copyEmailBtn = document.getElementById("copyEmailBtn");
+function setupCopyButton(buttonId, attrName, fallbackIcon) {
+  const btn = document.getElementById(buttonId);
+  if (!btn) return;
 
-if (copyEmailBtn) {
-  const defaultLabel = copyEmailBtn.innerHTML;
+  const defaultLabel = btn.innerHTML;
 
-  copyEmailBtn.addEventListener("click", async () => {
-    const email = copyEmailBtn.getAttribute("data-email");
+  btn.addEventListener("click", async () => {
+    const value = btn.getAttribute(attrName);
     try {
-      await navigator.clipboard.writeText(email);
-      copyEmailBtn.innerHTML =
+      await navigator.clipboard.writeText(value);
+      btn.innerHTML =
         '<i class="bi bi-check-lg" aria-hidden="true"></i> Copied!';
       setTimeout(() => {
-        copyEmailBtn.innerHTML = defaultLabel;
+        btn.innerHTML = defaultLabel;
       }, 2000);
     } catch {
-      copyEmailBtn.innerHTML = `<i class="bi bi-envelope" aria-hidden="true"></i> ${email}`;
+      btn.innerHTML = `<i class="bi ${fallbackIcon}" aria-hidden="true"></i> ${value}`;
     }
   });
 }
+
+setupCopyButton("copyEmailBtn", "data-email", "bi-envelope");
+setupCopyButton("copyPhoneBtn", "data-phone", "bi-telephone");

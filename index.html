@@ -8,11 +8,11 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
     />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <!-- Navbar -->
@@ -64,19 +64,9 @@
             <h1 class="display-5 fw-bold mb-3">
               Building Python tools, web apps, and interactive software.
             </h1>
-            <p class="fs-5 text-muted-custom mb-4">
+            <p class="fs-5 text-muted-custom mb-0">
               Focused on software, web development, and networking.
             </p>
-            <div class="d-flex flex-wrap gap-2">
-              <a
-                href="https://github.com/johnnyyyyyyyy24"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-accent px-4 py-2"
-              >
-                GitHub Profile
-              </a>
-            </div>
           </div>
         </div>
       </div>
@@ -92,7 +82,7 @@
             </p>
             <h2 class="fw-bold mb-3">Hands-on software &amp; web builds.</h2>
             <p class="text-muted-custom mb-3">
-              I build from scratch, mostly Python projects and responsive
+              I build from scratch—mostly Python projects and responsive
               Bootstrap websites.
             </p>
             <p class="text-muted-custom mb-0">
@@ -279,6 +269,29 @@
           project? Reach out directly below.
         </p>
 
+        <!-- Direct Contact Details -->
+        <div
+          class="d-flex flex-column flex-md-row flex-wrap gap-3 gap-md-4 mb-4 small"
+        >
+          <div class="d-inline-flex align-items-center gap-2 text-muted-custom">
+            <i class="bi bi-facebook text-accent" aria-hidden="true"></i>
+            <span>facebook.com/YOUR_USERNAME_OR_ID</span>
+          </div>
+          <div class="d-inline-flex align-items-center gap-2 text-muted-custom">
+            <i class="bi bi-envelope text-accent" aria-hidden="true"></i>
+            <span>you@example.com</span>
+          </div>
+          <div class="d-inline-flex align-items-center gap-2 text-muted-custom">
+            <i class="bi bi-telephone text-accent" aria-hidden="true"></i>
+            <span>+63 900 000 0000</span>
+          </div>
+          <div class="d-inline-flex align-items-center gap-2 text-muted-custom">
+            <i class="bi bi-geo-alt text-accent" aria-hidden="true"></i>
+            <span>Lian, Batangas, Philippines</span>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
         <div class="d-flex flex-wrap gap-2">
           <a
             href="https://www.facebook.com/YOUR_USERNAME_OR_ID"
@@ -298,13 +311,15 @@
             <i class="bi bi-envelope" aria-hidden="true"></i>
             Copy Email
           </button>
-          <a
-            href="tel:+639000000000"
+          <button
+            type="button"
+            id="copyPhoneBtn"
+            data-phone="+63 900 000 0000"
             class="btn btn-outline-accent px-4 py-2 d-inline-flex align-items-center gap-2"
           >
             <i class="bi bi-telephone" aria-hidden="true"></i>
-            Call / Text
-          </a>
+            Copy Phone Number
+          </button>
           <a
             href="https://github.com/johnnyyyyyyyy24"
             target="_blank"

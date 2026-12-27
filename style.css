@@ -127,7 +127,7 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
-/* Tiles, cards & form */
+/* Tiles & cards */
 .info-tile {
   background-color: var(--bg);
   border: 1px solid var(--border);
@@ -136,8 +136,11 @@ body {
   padding: 1.5rem 1.75rem;
 }
 
-.project-tile,
-.contact-card {
+#projectGrid {
+  min-height: 240px;
+}
+
+.project-tile {
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -154,18 +157,6 @@ body {
 
 .project-tile p {
   margin-bottom: 1.25rem;
-}
-
-.contact-card:hover {
-  transform: none;
-}
-
-.contact-item {
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
-  border-radius: 8px;
-  padding: 0.9rem 1.15rem;
 }
 
 .tag {
@@ -187,15 +178,6 @@ body {
 
 .project-card.d-none {
   display: none !important;
-}
-
-/* Expand single visible card when filtered on desktop */
-@media (min-width: 768px) {
-  #projectGrid:has(.project-card:not(.d-none):only-child)
-    .project-card:not(.d-none) {
-    flex: 0 0 100%;
-    max-width: 100%;
-  }
 }
 
 /* Footer */
