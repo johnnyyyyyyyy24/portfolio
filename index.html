@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dev.portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top site-nav">
+      <div class="container-fluid px-4 px-lg-5">
+        <a class="navbar-brand" href="#hero"
+          >Dev<span class="brand-accent">.portfolio</span></a
+        >
+
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero">
+      <div class="container-fluid px-4 px-lg-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-9">
+            <p class="text-accent fw-semibold mb-2">
+              Developer &amp; CS Student
+            </p>
+            <h1 class="display-5 fw-bold mb-3">
+              Building Python tools, web apps, and interactive software.
+            </h1>
+            <p class="fs-5 text-muted-custom mb-4">
+              Focused on software, web development, and networking.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a
+                href="https://github.com/johnnyyyyyyyy24"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-accent px-4 py-2"
+              >
+                GitHub Profile
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="surface-band">
+      <div class="container-fluid px-4 px-lg-5">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-5">
+            <p class="text-accent fw-semibold small text-uppercase mb-1">
+              About
+            </p>
+            <h2 class="fw-bold mb-3">Hands-on software &amp; web builds.</h2>
+            <p class="text-muted-custom mb-3">
+              I build from scratch, mostly Python projects and responsive
+              Bootstrap websites.
+            </p>
+            <p class="text-muted-custom mb-0">
+              I also use AI in my workflow to help build projects, identify
+              bugs, and fix errors, alongside exploring Android packaging for
+              Python apps.
+            </p>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-4">
+              <div class="col-sm-6">
+                <div class="info-tile h-100">
+                  <h5 class="fw-bold mb-1">AI Workflow</h5>
+                  <p class="small text-muted-custom mb-0">
+                    Using AI tools to build faster, spot bugs, and fix errors.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="info-tile h-100">
+                  <h5 class="fw-bold mb-1">Web Tools</h5>
+                  <p class="small text-muted-custom mb-0">
+                    HTML, CSS, JS &amp; Bootstrap on GitHub Pages.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="info-tile h-100">
+                  <h5 class="fw-bold mb-1">Networking</h5>
+                  <p class="small text-muted-custom mb-0">
+                    Switch forwarding, routing, and core protocols.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="info-tile h-100">
+                  <h5 class="fw-bold mb-1">Security</h5>
+                  <p class="small text-muted-custom mb-0">
+                    Networking &amp; cybersecurity fundamentals.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container-fluid px-4 px-lg-5">
+        <div
+          class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3"
+        >
+          <div>
+            <p class="text-accent fw-semibold small text-uppercase mb-1">
+              Projects
+            </p>
+            <h2 class="fw-bold mb-0">Things I've built.</h2>
+          </div>
+          <div class="btn-group" role="group" aria-label="Filter projects">
+            <button
+              type="button"
+              class="btn btn-outline-accent btn-sm active filter-btn"
+              data-filter="all"
+            >
+              All
+            </button>
+            <button
+              type="button"
+              class="btn btn-outline-accent btn-sm filter-btn"
+              data-filter="python"
+            >
+              Python
+            </button>
+            <button
+              type="button"
+              class="btn btn-outline-accent btn-sm filter-btn"
+              data-filter="web"
+            >
+              Web
+            </button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="projectGrid">
+          <!-- Project 1 -->
+          <div class="col-md-6 project-card" data-category="web">
+            <div class="project-tile h-100 d-flex flex-column">
+              <span class="tag align-self-start mb-3">Web / GitHub Pages</span>
+              <h5 class="fw-bold mb-2">Responsive Web App</h5>
+              <p class="small text-muted-custom flex-grow-1">
+                A lightweight, mobile-friendly site built with HTML, CSS, and
+                JavaScript, deployed and hosted directly through GitHub Pages.
+              </p>
+              <a
+                href="https://github.com/johnnyyyyyyyy24"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-accent text-decoration-none small fw-semibold mt-2"
+              >
+                View on GitHub →
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 project-card" data-category="python">
+            <div class="project-tile h-100 d-flex flex-column">
+              <span class="tag align-self-start mb-3">Mobile / Packaging</span>
+              <h5 class="fw-bold mb-2">Python to Android</h5>
+              <p class="small text-muted-custom flex-grow-1">
+                Testing build and packaging workflows to turn desktop Python
+                projects into installable Android apps for Google Play Store
+                distribution.
+              </p>
+              <a
+                href="#contact"
+                class="text-accent text-decoration-none small fw-semibold mt-2"
+              >
+                Ask about it →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="surface-band">
+      <div class="container-fluid px-4 px-lg-5">
+        <div class="mb-4">
+          <p class="text-accent fw-semibold small text-uppercase mb-1">
+            Skills
+          </p>
+          <h2 class="fw-bold mb-0">Tools &amp; technologies.</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="info-tile h-100">
+              <h5 class="fw-bold mb-3">Development</h5>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tag">Python</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Bootstrap 5</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="info-tile h-100">
+              <h5 class="fw-bold mb-3">Networking &amp; Security</h5>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tag">Switch Forwarding</span>
+                <span class="tag">Routing</span>
+                <span class="tag">Network Fundamentals</span>
+                <span class="tag">Cybersecurity Basics</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="info-tile h-100">
+              <h5 class="fw-bold mb-3">Workflow</h5>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tag">Git &amp; GitHub Pages</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">AI Debugging</span>
+                <span class="tag">Windows Dev</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container-fluid px-4 px-lg-5">
+        <p class="text-accent fw-semibold small text-uppercase mb-1">Contact</p>
+        <h2 class="fw-bold mb-2">Get in touch.</h2>
+        <p class="text-muted-custom mb-4">
+          Questions about a build, networking notes, or collaborating on a
+          project? Reach out directly below.
+        </p>
+
+        <div class="d-flex flex-wrap gap-2">
+          <a
+            href="https://www.facebook.com/YOUR_USERNAME_OR_ID"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-accent px-4 py-2 d-inline-flex align-items-center gap-2"
+          >
+            <i class="bi bi-facebook" aria-hidden="true"></i>
+            Message on Facebook
+          </a>
+          <button
+            type="button"
+            id="copyEmailBtn"
+            data-email="you@example.com"
+            class="btn btn-outline-accent px-4 py-2 d-inline-flex align-items-center gap-2"
+          >
+            <i class="bi bi-envelope" aria-hidden="true"></i>
+            Copy Email
+          </button>
+          <a
+            href="tel:+639000000000"
+            class="btn btn-outline-accent px-4 py-2 d-inline-flex align-items-center gap-2"
+          >
+            <i class="bi bi-telephone" aria-hidden="true"></i>
+            Call / Text
+          </a>
+          <a
+            href="https://github.com/johnnyyyyyyyy24"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-accent px-4 py-2 d-inline-flex align-items-center gap-2"
+          >
+            <i class="bi bi-github" aria-hidden="true"></i>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div
+        class="container-fluid px-4 px-lg-5 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 small text-muted-custom"
+      >
+        <span>&copy; <span id="year"></span> Dev.portfolio</span>
+        <div class="d-flex gap-3">
+          <a
+            href="https://www.facebook.com/YOUR_USERNAME_OR_ID"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-muted-custom text-decoration-none"
+          >
+            Facebook
+          </a>
+          <a
+            href="https://github.com/johnnyyyyyyyy24"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-muted-custom text-decoration-none"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,206 @@
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Keep scrolled sections cleanly below the sticky navbar */
+#hero,
+#about,
+#projects,
+#skills,
+#contact {
+  scroll-margin-top: 100px;
+}
+
+/* Navbar */
+.site-nav {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-nav .navbar-brand {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.site-nav .navbar-brand .brand-accent {
+  color: var(--accent);
+}
+
+.site-nav .nav-link {
+  color: var(--muted);
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 0.35rem;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link:focus {
+  color: var(--accent);
+}
+
+.site-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.site-nav .nav-link:hover::after,
+.site-nav .nav-link:focus::after {
+  width: 100%;
+}
+
+/* Reusable colors & buttons */
+.text-accent {
+  color: var(--accent);
+}
+
+.text-muted-custom {
+  color: var(--muted);
+}
+
+.btn-accent {
+  background-color: var(--accent);
+  color: #ffffff;
+  border: 1px solid var(--accent);
+  font-weight: 500;
+}
+
+.btn-accent:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: #ffffff;
+}
+
+.btn-outline-accent {
+  background-color: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  font-weight: 500;
+}
+
+.btn-outline-accent:hover {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+/* Section spacing & bands */
+#hero {
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
+}
+
+#about,
+#projects,
+#skills,
+#contact {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+}
+
+.surface-band {
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Tiles, cards & form */
+.info-tile {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 1.5rem 1.75rem;
+}
+
+.project-tile,
+.contact-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.75rem 2rem;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.project-tile:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+
+.project-tile p {
+  margin-bottom: 1.25rem;
+}
+
+.contact-card:hover {
+  transform: none;
+}
+
+.contact-item {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 0.9rem 1.15rem;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  color: var(--accent);
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.filter-btn.active {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.project-card.d-none {
+  display: none !important;
+}
+
+/* Expand single visible card when filtered on desktop */
+@media (min-width: 768px) {
+  #projectGrid:has(.project-card:not(.d-none):only-child)
+    .project-card:not(.d-none) {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 1.75rem 0;
+}
